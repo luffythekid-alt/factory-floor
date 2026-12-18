@@ -1,16 +1,6 @@
 {
   "snapshots": [
     {
-      "timestamp": 1786944576,
-      "datetime": "2026-08-17T05:29:36.679184+00:00",
-      "marketCap": 57018,
-      "price": 5.717e-07,
-      "volume24h": 0.52,
-      "liquidity": 260771.49,
-      "priceChange24h": 0.31,
-      "totalRevenue": null
-    },
-    {
       "timestamp": 1786948889,
       "datetime": "2026-08-17T06:41:29.463013+00:00",
       "marketCap": 57018,
@@ -7198,6 +7188,16 @@
       "volume24h": 28.85,
       "liquidity": 29481.54,
       "priceChange24h": -0.1,
+      "totalRevenue": null
+    },
+    {
+      "timestamp": 1797633300,
+      "datetime": "2026-12-18T22:35:00.091516+00:00",
+      "marketCap": 34959,
+      "price": 3.505e-07,
+      "volume24h": 165.49,
+      "liquidity": 30752.88,
+      "priceChange24h": 3.89,
       "totalRevenue": null
     }
   ]
